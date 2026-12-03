@@ -43,18 +43,39 @@ void vector_max() {
     (void)best;
 }
 
+void factorial_sum() {
+    int acc = 0;
+    int fact = 1;
+    for (int i = 1; i <= 6; ++i) { fact *= i; acc += fact; }
+    (void)acc;
+}
+
+void digit_sum() {
+    int n = 9081;
+    int total = 0;
+    while (n > 0) {
+        total += n % 10;
+        n /= 10;
+    }
+    (void)total;
+}
+
 extern "C" int placid_haven();
-extern "C" void ivory_ember();
-extern "C" void gentle_maple();
-extern "C" void cobalt_grove();
+extern "C" void placid_willow();
+extern "C" void quiet_ripple();
+extern "C" void quiet_signal();
+extern "C" void subtle_spruce();
 
 int main() {
     pick_max();
     alternate_sum();
     text_contains();
     vector_max();
-    ivory_ember();
-    gentle_maple();
-    cobalt_grove();
+    factorial_sum();
+    digit_sum();
+    placid_willow();
+    quiet_ripple();
+    quiet_signal();
+    subtle_spruce();
     return placid_haven();
 }
